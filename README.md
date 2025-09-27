@@ -45,7 +45,7 @@ pip install pandas boto3 tqdm sentence-transformers transformers torch
 ```
 
 **4. Run the Notebook:**
-Launch Jupyter and open the `notebook.ipynb` file. Run the cells sequentially from top to bottom to execute the entire workflow.
+Launch Jupyter and open the `rnd_ai.py` file. Run the cells sequentially from top to bottom to execute the entire workflow.
 ```bash
 jupyter notebook
 ```
